@@ -4,14 +4,18 @@ Ce dossier contient le code source Android. Le fichier APK n'est pas encore comp
 
 COMMENT OBTENIR L'APK UNIQUEMENT AVEC UN TÉLÉPHONE
 1. Ouvrir github.com dans Chrome et se connecter/créer un compte GitHub.
-2. Créer un nouveau dépôt (repository) public nommé PalmerSecurityAndroid.
+2. Ouvrir le dépôt GitHub PALMER-SECURITY-ANDROID.
 3. Décompresser ce ZIP avec une application de fichiers/archives sur Android.
-4. Dans le dépôt GitHub, utiliser Add file > Upload files et téléverser tous les fichiers et dossiers du projet (y compris .github).
+4. Téléverser la structure complète du projet, en conservant notamment les dossiers app et .github.
 5. Valider avec Commit changes. GitHub Actions lancera la compilation.
 6. Ouvrir l'onglet Actions > Build PALMER SECURITY APK.
 7. Ouvrir la dernière exécution réussie et télécharger l'artefact PALMER-SECURITY-APK.
-8. Dans l'archive téléchargée, récupérer app-debug.apk puis l'ouvrir pour installer.
+8. Dans l'archive téléchargée, récupérer PALMER-SECURITY.apk puis l'ouvrir pour installer.
    Android peut demander d'autoriser Chrome ou le gestionnaire de fichiers à installer des applications inconnues.
+
+POUR COMPILER LOCALEMENT
+Avec Java 17 et le SDK Android 36 installés, exécuter ./gradlew :app:assembleDebug.
+L'APK debug est créé dans app/build/outputs/apk/debug/app-debug.apk.
 
 NOTES
 - Le build debug est signé avec une clé de test générée automatiquement par Android Gradle Plugin.
