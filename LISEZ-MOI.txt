@@ -1,0 +1,21 @@
+PALMER SECURITY — projet Android (version bêta 0.1.0)
+
+Ce dossier contient le code source Android. Le fichier APK n'est pas encore compilé.
+
+COMMENT OBTENIR L'APK UNIQUEMENT AVEC UN TÉLÉPHONE
+1. Ouvrir github.com dans Chrome et se connecter/créer un compte GitHub.
+2. Créer un nouveau dépôt (repository) public nommé PalmerSecurityAndroid.
+3. Décompresser ce ZIP avec une application de fichiers/archives sur Android.
+4. Dans le dépôt GitHub, utiliser Add file > Upload files et téléverser tous les fichiers et dossiers du projet (y compris .github).
+5. Valider avec Commit changes. GitHub Actions lancera la compilation.
+6. Ouvrir l'onglet Actions > Build PALMER SECURITY APK.
+7. Ouvrir la dernière exécution réussie et télécharger l'artefact PALMER-SECURITY-APK.
+8. Dans l'archive téléchargée, récupérer app-debug.apk puis l'ouvrir pour installer.
+   Android peut demander d'autoriser Chrome ou le gestionnaire de fichiers à installer des applications inconnues.
+
+NOTES
+- Le build debug est signé avec une clé de test générée automatiquement par Android Gradle Plugin.
+- Première version : compte administrateur local unique, connexion locale et verrouillage d'inactivité.
+- Pas encore de vrai multi-utilisateur/approbation distante, coffre-fort chiffré opérationnel, récupération SMS/e-mail ou antivirus.
+- Ne pas utiliser cette bêta pour protéger des données sensibles.
+- Ne partage jamais ton mot de passe GitHub ou le mot de passe de PALMER SECURITY dans le chat.
